@@ -2,220 +2,309 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Oussama EL QABBAB - Student Engineer</title>
+  <meta name="description" content="Portfolio of Oussama El Qabbab, second-year engineering student in High-Performance Computing and Big Data at ENSEEIHT, Toulouse: projects, studies, work experience and CV.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314706c'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23fde725' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <h1>Oussama EL QABBAB</h1>
-      <p>Student Engineer</p>
-    </div>
-    <nav>
-      <ul>
-        <li><label for="tab1">HOME</label></li>
-        <li><label for="tab2">ENGINEERING COURSE</label></li>
-        <li><label for="tab3">INTERNATIONAL MOBILITY</label></li>
-        <li><label for="tab4">Career Development</label></li>
-        <li><label for="tab5">Sustainability & Civic Engagement</label></li>
-        <li><label for="tab6">Sport & other activities</label></li>
-      </ul>
+  <!-- Pour changer un texte : modifiez la version lang="en" ET la version lang="fr" -->
+
+  <header class="top">
+    <a class="name" href="#home">Oussama EL QABBAB <small>Student Engineer</small></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#projects"><span lang="en">Projects</span><span lang="fr">Projets</span></a>
+      <a href="#studies"><span lang="en">Engineering course</span><span lang="fr">Formation</span></a>
+      <a href="#mobility"><span lang="en">International mobility</span><span lang="fr">Mobilité internationale</span></a>
+      <a href="#work"><span lang="en">Career</span><span lang="fr">Carrière</span></a>
+      <a href="#civic"><span lang="en">Civic engagement</span><span lang="fr">Engagement</span></a>
+      <a href="#sport">Sport</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <button class="lang" id="lang" type="button" aria-label="Passer le site en français">FR</button>
   </header>
 
   <main>
-    <!-- Onglets contrôlés par input radio -->
-    <input type="radio" name="tab" id="tab1" checked>
-    <input type="radio" name="tab" id="tab2">
-    <input type="radio" name="tab" id="tab3">
-    <input type="radio" name="tab" id="tab4">
-    <input type="radio" name="tab" id="tab5">
-    <input type="radio" name="tab" id="tab6">
-
-    <!-- 🏠 HOME -->
-    <section class="tab-content" id="content1">
-      <div class="intro">
-        <div class="photo-card">
-          <img src="KABA.jpg" alt="Profile picture of Oussama EL QABBAB">
-          <h2>EL QABBAB Oussama</h2>
-          <hr>
-          <p>STUDENT<br><span>AT ENSEEIHT</span></p>
-        </div>
-
-        <div class="hello-section">
-          <h1>Hello</h1>
-          <p>
-            🧑‍💻 <strong>Oussama EL QABBAB</strong><br>
-            First-Year Engineering Student – Digital Sciences<br>
-            ENSEEIHT (N7) – Toulouse, France<br><br>
-            📧 <a href="mailto:ossamalkbab@gmail.com">ossamalkbab@gmail.com</a><br>
-            📞 +33 7 59 23 42 12<br>
-            📍 Toulouse, France
+    <!-- ===== ACCUEIL ===== -->
+    <section class="hero" id="home">
+      <canvas id="waves" aria-hidden="true"></canvas>
+      <div class="inside">
+        <div>
+          <h1>Oussama<br>EL QABBAB</h1>
+          <p class="lead">
+            <span lang="en">Second-year engineering student in high-performance computing and big data at ENSEEIHT, Toulouse.</span>
+            <span lang="fr">Élève ingénieur en 2<sup>e</sup> année, filière HPC et Big Data, à l’ENSEEIHT de Toulouse.</span>
           </p>
+          <div class="actions">
+            <a class="button" href="#projects"><span lang="en">See my projects</span><span lang="fr">Voir mes projets</span></a>
+            <a class="button outline" href="#work"><span lang="en">Get my CV</span><span lang="fr">Voir mon CV</span></a>
+          </div>
+          <div class="links">
+            <a href="https://github.com/elqabbab-oussama">GitHub</a>
+            <a href="https://www.linkedin.com/in/oussama-el-qabbab-68a100439/">LinkedIn</a>
+          </div>
         </div>
-         <div class="aboutme-video-section">
-      <h2>More About Me</h2>
-      <iframe 
-        width="100%" 
-        height="315" 
-        src="https://youtube.com/embed/QSf7lGrn9u4?si=GbLvuYc2DeolwhSX" 
-        title="YouTube video player" 
-        frameborder="0" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-        allowfullscreen>
-      </iframe>
-      <p>I’m passionate about digital engineering, technology, and continuous learning. Outside of academics, I enjoy exploring new cultures, sports, and engaging in community activities.</p>
-    </div>
+        <div class="portrait" id="portrait"><img src="images/oussama.jpg" width="408" height="416" alt="Oussama El Qabbab"></div>
+      </div>
+      <p class="note">
+        <span lang="en">A wave equation, solved live on <span class="cells">thousands of</span> cells. Click to drop a wave: it bounces off my photo.</span>
+        <span lang="fr">Une équation d’ondes, résolue en direct sur <span class="cells">des milliers de</span> cellules. Cliquez pour créer une onde : elle rebondit sur ma photo.</span>
+      </p>
+    </section>
+
+    <!-- ===== PARCOURS ===== -->
+    <section id="path">
+      <h2><span lang="en">From Benguerir to Toulouse</span><span lang="fr">De Benguerir à Toulouse</span></h2>
+      <ol class="path">
+        <li style="--dot:#3b0f56">
+          <span class="when">2023</span>
+          <h3><span lang="en">Baccalauréat, highest honours</span><span lang="fr">Baccalauréat, mention Très Bien</span></h3>
+          <p>Lycée d’Excellence de Benguerir (LydEx), <span lang="en">Morocco</span><span lang="fr">Maroc</span></p>
+        </li>
+        <li style="--dot:#2f4d86">
+          <span class="when">2023 – 2025</span>
+          <h3><span lang="en">Preparatory classes</span><span lang="fr">Classes préparatoires</span></h3>
+          <p><span lang="en">Two years at LydEx to prepare for the engineering school entrance exams.</span><span lang="fr">Deux ans au LydEx pour préparer les concours des écoles d’ingénieurs.</span></p>
+        </li>
+        <li style="--dot:#14706c">
+          <span class="when">2025 – 2026</span>
+          <h3><span lang="en">First year at ENSEEIHT</span><span lang="fr">Première année à l’ENSEEIHT</span></h3>
+          <p><span lang="en">Digital Sciences: maths, programming, signals, networks and systems.</span><span lang="fr">Sciences du Numérique : maths, programmation, signal, réseaux et systèmes.</span></p>
+        </li>
+        <li style="--dot:#3bb273">
+          <span class="when">2026 – 2027</span>
+          <h3><span lang="en">HPC and Big Data track</span><span lang="fr">Filière HPC et Big Data</span></h3>
+          <p><span lang="en">Second year at ENSEEIHT.</span><span lang="fr">Deuxième année à l’ENSEEIHT.</span></p>
+          <span class="now"><span lang="en">I am here</span><span lang="fr">Je suis ici</span></span>
+        </li>
+        <li style="--dot:#fde725">
+          <span class="when">2028</span>
+          <h3><span lang="en">Engineering degree</span><span lang="fr">Diplôme d’ingénieur</span></h3>
+          <p><span lang="en">Expected in July 2028.</span><span lang="fr">Prévu en juillet 2028.</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section class="projects" id="projects">
+      <h2><span lang="en">Projects you can try here</span><span lang="fr">Des projets à essayer ici</span></h2>
+
+      <article class="project">
+        <div class="demo">
+          <ol class="stages">
+            <li><b>Extract</b><span lang="en">100 products, 22 fields</span><span lang="fr">100 produits, 22 champs</span></li>
+            <li><b>Transform</b><span lang="en">4 fields kept</span><span lang="fr">4 champs gardés</span></li>
+            <li><b>Load</b><span lang="en">100 rows in SQLite</span><span lang="fr">100 lignes dans SQLite</span></li>
+          </ol>
+          <canvas id="pipe" aria-hidden="true"></canvas>
+          <ol class="top5" id="top5">
+            <li><span>Rolex Submariner Watch</span><span>$13,999.99</span><i style="--w:100%"></i></li>
+            <li><span>Rolex Cellini Moonphase</span><span>$12,999.99</span><i style="--w:92.9%"></i></li>
+            <li><span>Rolex Datejust</span><span>$10,999.99</span><i style="--w:78.6%"></i></li>
+            <li><span>Rolex Cellini Date Black Dial</span><span>$8,999.99</span><i style="--w:64.3%"></i></li>
+            <li><span>Annibale Colombo Sofa</span><span>$2,499.99</span><i style="--w:17.9%"></i></li>
+          </ol>
+          <div class="bar">
+            <p><span lang="en">Each square is a product, coloured by category. The list is the project’s SQL query: the five highest prices.</span><span lang="fr">Chaque carré est un produit, coloré par catégorie. La liste est la requête SQL du projet : les cinq prix les plus élevés.</span></p>
+            <button class="button" id="run" type="button"><span lang="en">Run the pipeline</span><span lang="fr">Lancer le pipeline</span></button>
+          </div>
+        </div>
+        <div>
+          <h3><span lang="en">E-commerce data pipeline</span><span lang="fr">Pipeline de données e-commerce</span></h3>
+          <p>
+            <span lang="en">I built a complete ETL pipeline: it reads products from a web API, cleans them, stores them in a database and answers questions in SQL. It uses only Python’s standard library.</span>
+            <span lang="fr">J’ai construit un pipeline ETL complet : il lit des produits depuis une API web, les nettoie, les range dans une base de données et répond à des questions en SQL. Il n’utilise que la bibliothèque standard de Python.</span>
+          </p>
+          <p class="tech">Python, SQL, SQLite, JSON, CSV, Linux</p>
+          <a class="code" href="https://github.com/elqabbab-oussama/data-pipeline-project-"><span lang="en">View the code on GitHub</span><span lang="fr">Voir le code sur GitHub</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="demo">
+          <div class="space" id="space">
+            <canvas id="orbit" aria-hidden="true"></canvas>
+            <button id="magnet" type="button" aria-label="Magnet. Move it with the arrow keys."></button>
+          </div>
+          <div class="bar">
+            <p id="orbit-state" role="status">
+              <span lang="en">Drag the green magnet to bend the satellite’s path to the yellow target.</span>
+              <span lang="fr">Déplacez l’aimant vert pour courber la trajectoire du satellite jusqu’à la cible jaune.</span>
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3><span lang="en">Gravity-Bot, a physics strategy game</span><span lang="fr">Gravity-Bot, un jeu de stratégie physique</span></h3>
+          <p>
+            <span lang="en">A Java game built by a team of nine students in our first year. The player places magnets, thrusters and teleporters to guide a satellite.</span>
+            <span lang="fr">Un jeu en Java créé par une équipe de neuf étudiants en première année. Le joueur place des aimants, des propulseurs et des téléporteurs pour guider un satellite.</span>
+          </p>
+          <p>
+            <span lang="en">My part was quality: I wrote JUnit tests for the physics engine, covering projectiles, collisions, vector maths and the winning condition.</span>
+            <span lang="fr">Mon rôle était la qualité : j’ai écrit les tests JUnit du moteur physique, pour les projectiles, les collisions, les calculs de vecteurs et la condition de victoire.</span>
+          </p>
+          <p class="tech">Java, JUnit, Git</p>
+          <a class="code" href="https://github.com/TooLoss/gravity-bot"><span lang="en">View the team’s code on GitHub</span><span lang="fr">Voir le code de l’équipe sur GitHub</span></a>
+        </div>
+      </article>
+
+      <article class="research">
+        <h3><span lang="en">Loudspeaker research project</span><span lang="fr">Projet de recherche sur le haut-parleur</span></h3>
+        <p>
+          <span lang="en">For my TIPE, the research project of the preparatory classes, I studied how to improve the way an electrodynamic loudspeaker turns electricity into sound.</span>
+          <span lang="fr">Pour mon TIPE, en classes préparatoires, j’ai étudié comment optimiser la conversion électroacoustique d’un haut-parleur électrodynamique.</span>
+        </p>
+      </article>
+    </section>
+
+    <!-- ===== ÉTUDES ===== -->
+    <section id="studies">
+      <h2><span lang="en">Engineering course</span><span lang="fr">Formation d’ingénieur</span></h2>
+      <p class="lead"><span lang="en">My courses at ENSEEIHT. Choose a theme to see where it appears.</span><span lang="fr">Mes cours à l’ENSEEIHT. Choisissez un thème pour voir où il apparaît.</span></p>
+
+      <div class="filters" id="filters">
+        <button type="button" data-theme="all" aria-pressed="true"><span lang="en">Everything</span><span lang="fr">Tout</span></button>
+        <button type="button" class="maths" data-theme="maths" aria-pressed="false"><span lang="en">Maths</span><span lang="fr">Maths</span></button>
+        <button type="button" class="prog" data-theme="prog" aria-pressed="false"><span lang="en">Programming</span><span lang="fr">Programmation</span></button>
+        <button type="button" class="data" data-theme="data" aria-pressed="false"><span lang="en">Data and learning</span><span lang="fr">Données et apprentissage</span></button>
+        <button type="button" class="sys" data-theme="sys" aria-pressed="false"><span lang="en">Systems and networks</span><span lang="fr">Systèmes et réseaux</span></button>
+      </div>
+
+      <div class="terms" id="terms">
+        <div>
+          <h3><span lang="en">First year, semester 1 (S5)</span><span lang="fr">Première année, semestre 1 (S5)</span></h3>
+          <ul>
+            <li class="maths"><span lang="en">Integration and applications, probability</span><span lang="fr">Intégration et applications, probabilités</span></li>
+            <li class="prog"><span lang="en">Imperative programming</span><span lang="fr">Programmation impérative</span></li>
+            <li class="maths"><span lang="en">Numerical analysis, statistics</span><span lang="fr">Analyse numérique, statistiques</span></li>
+            <li class="data"><span lang="en">Control theory, data analysis</span><span lang="fr">Automatique, analyse de données</span></li>
+            <li class="sys"><span lang="en">Modelling, computer architecture</span><span lang="fr">Modélisation, architecture</span></li>
+            <li class="human"><span lang="en">English, German, sport, careers and management</span><span lang="fr">Anglais, allemand, sport, carrières et management</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3><span lang="en">First year, semester 2 (S6)</span><span lang="fr">Première année, semestre 2 (S6)</span></h3>
+          <ul>
+            <li class="sys"><span lang="en">Signal processing, telecommunications</span><span lang="fr">Traitement du signal, télécommunications</span></li>
+            <li class="sys"><span lang="en">Networks</span><span lang="fr">Réseaux</span></li>
+            <li class="data"><span lang="en">Scientific computing, machine learning</span><span lang="fr">Calcul scientifique, apprentissage</span></li>
+            <li class="prog"><span lang="en">Object-oriented technology</span><span lang="fr">Technologie objet</span></li>
+            <li class="sys"><span lang="en">Architecture, operating systems</span><span lang="fr">Architecture, système</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="year2">
+        <h3><span lang="en">Second year, in progress</span><span lang="fr">Deuxième année, en cours</span></h3>
+        <p><span lang="en">I chose the High-Performance Computing and Big Data track: making large computations run fast, and making large amounts of data useful.</span><span lang="fr">J’ai choisi la filière HPC et Big Data : faire tourner vite de grands calculs, et rendre utiles de grandes quantités de données.</span></p>
       </div>
     </section>
 
-    <!-- ⚙️ ENGINEERING COURSE -->
-    <section class="tab-content" id="content2">
-      <h2>Engineering Courses</h2>
-      <p>This section describes the courses and projects completed each semester at ENSEEIHT.</p>
-
-      <div class="sub-tabs">
-        <h3>Semester 1</h3>
-        <p>During my first semester, I studied the core foundations of digital sciences, including:</p>
-        <ul>
-          <li>Soft and Human Skills (English, Deutsch, Sport, Careers and Management)</li>
-          <li>Introduction to programming (Python, C, Ada)</li>
-          <li>Integration and Probabilities</li>
-          <li>Data Analysis</li>
-          <li>Modelisation</li>
-          <li>Statistics</li>
-          <li>Optimization</li>
-        </ul>
-        <p>
-          We also worked on small programming and design projects, applying theoretical knowledge to real-life problems.  
-          (This section will be updated after each semester to include new courses and reflections.)
-        </p>
+    <!-- ===== MOBILITÉ INTERNATIONALE ===== -->
+    <section class="mobility" id="mobility">
+      <h2><span lang="en">International mobility</span><span lang="fr">Mobilité internationale</span></h2>
+      <p class="lead"><span lang="en">I came from Morocco to study in France. These are the two countries where I would like to go next, to study or to work.</span><span lang="fr">Je suis venu du Maroc pour étudier en France. Voici les deux pays où j’aimerais aller ensuite, pour étudier ou travailler.</span></p>
+      <svg id="route" viewBox="0 0 1000 300" role="img" aria-label="Morocco, France, then Japan and the United States"></svg>
+      <div class="pair">
+        <div>
+          <h3><span lang="en">United States</span><span lang="fr">États-Unis</span></h3>
+          <p><span lang="en">A hub for innovation, research and entrepreneurship. I would like to join an exchange programme and work on advanced engineering projects there.</span><span lang="fr">Un pays d’innovation, de recherche et d’entrepreneuriat. J’aimerais y suivre un programme d’échange et travailler sur des projets d’ingénierie de pointe.</span></p>
+        </div>
+        <div>
+          <h3><span lang="en">Japan</span><span lang="fr">Japon</span></h3>
+          <p><span lang="en">Its technology and its education system fascinate me. I would like to discover its engineering culture and its work ethic.</span><span lang="fr">Sa technologie et son système éducatif me fascinent. J’aimerais découvrir sa culture de l’ingénierie et sa rigueur au travail.</span></p>
+        </div>
       </div>
     </section>
 
-    <!-- 🌍 INTERNATIONAL MOBILITY -->
-<!-- 🌍 INTERNATIONAL MOBILITY -->
-<section class="tab-content" id="content3">
-  <div class="mobility-section">
-    <h2>International Mobility</h2>
-    <p>
-      I am deeply interested in international opportunities to study, work, and explore new cultures.
-      Here are two countries where I aspire to gain academic and cultural experiences.
-    </p>
-
-    <div class="mobility-grid">
-      <!-- 🇯🇵 Japan -->
-      <div class="country-card">
-        <h3>Japan 🇯🇵</h3>
-        <p>
-          Japan fascinates me for its technological excellence and strong educational system.  
-          I would like to experience its innovative engineering culture and disciplined work ethic.
-        </p>
+    <!-- ===== TRAVAIL ET CV ===== -->
+    <section class="work" id="work">
+      <div class="cols">
+        <div>
+          <h2><span lang="en">Career development</span><span lang="fr">Projet professionnel</span></h2>
+          <p class="lead">
+            <span lang="en">I am looking for an internship or a job in data, high-performance computing or software. I would like to gain international experience and work in multidisciplinary teams.</span>
+            <span lang="fr">Je cherche un stage ou un emploi dans la data, le calcul haute performance ou le développement. J’aimerais acquérir une expérience internationale et travailler dans des équipes pluridisciplinaires.</span>
+          </p>
+          <div class="actions">
+            <a class="button" href="Fr.pdf" target="_blank" rel="noopener"><span lang="en">CV in French (PDF)</span><span lang="fr">CV en français (PDF)</span></a>
+            <a class="button outline" href="ang.pdf" target="_blank" rel="noopener"><span lang="en">CV in English (PDF)</span><span lang="fr">CV en anglais (PDF)</span></a>
+          </div>
+          <dl class="skills">
+            <div><dt><span lang="en">Programming</span><span lang="fr">Programmation</span></dt><dd>Python, SQL, Java, C, Ada</dd></div>
+            <div><dt><span lang="en">Tools</span><span lang="fr">Outils</span></dt><dd>Git, GitHub, Linux, SQLite, JUnit</dd></div>
+            <div><dt><span lang="en">Languages</span><span lang="fr">Langues</span></dt><dd><span lang="en">Arabic (native), French (fluent), English (intermediate), Spanish (basic)</span><span lang="fr">Arabe (langue maternelle), français (courant), anglais (intermédiaire), espagnol (notions)</span></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3><span lang="en">Jobs that taught me rigour and service</span><span lang="fr">Des emplois qui m’ont appris la rigueur et le service</span></h3>
+          <ul class="jobs">
+            <li><b>Rentrédiscount</b><span><span lang="en">Summer 2025</span><span lang="fr">Été 2025</span></span><span class="what"><span lang="en">Order picker: preparing orders, checking quality, organising stock.</span><span lang="fr">Préparateur de commandes : préparation, contrôle qualité, organisation du stock.</span></span></li>
+            <li><b>Marjane, <span lang="en">Morocco</span><span lang="fr">Maroc</span></b><span><span lang="en">January – September 2024</span><span lang="fr">Janvier – septembre 2024</span></span><span class="what"><span lang="en">Sales assistant: advising customers, till, shelves and stock.</span><span lang="fr">Vendeur conseil : conseil aux clients, caisse, rayons et stocks.</span></span></li>
+            <li><b>Restaurant, <span lang="en">Morocco</span><span lang="fr">Maroc</span></b><span>2023 – 2024</span><span class="what"><span lang="en">Team member: kitchen, service and till at a fast pace.</span><span lang="fr">Équipier : cuisine, service et caisse, à un rythme soutenu.</span></span></li>
+            <li><b>Carrefour, <span lang="en">Morocco</span><span lang="fr">Maroc</span></b><span><span lang="en">2 months</span><span lang="fr">2 mois</span></span><span class="what"><span lang="en">Cashier: payments, cash control and customer welcome.</span><span lang="fr">Employé de caisse : encaissement, contrôle de la monnaie et accueil.</span></span></li>
+          </ul>
+        </div>
       </div>
+    </section>
 
-      <!-- 🇺🇸 USA -->
-      <div class="country-card">
-        <h3>United States 🇺🇸</h3>
-        <p>
-          The USA is a hub for innovation, research, and entrepreneurship.  
-          I aim to explore opportunities for exchange programs and cutting-edge engineering projects there.
-        </p>
+    <!-- ===== ENGAGEMENT ===== -->
+    <section class="civic" id="civic">
+      <h2><span lang="en">Sustainability and civic engagement</span><span lang="fr">Développement durable et engagement citoyen</span></h2>
+      <div class="trio">
+        <div>
+          <h3><span lang="en">Competitions</span><span lang="fr">Compétitions</span></h3>
+          <p><span lang="en">I took part in the Mathematics and Physics Olympiads and in computer science contests. They trained my analytical and creative thinking.</span><span lang="fr">J’ai participé aux Olympiades de mathématiques et de physique et à des concours d’informatique. Ils ont développé mon esprit d’analyse et ma créativité.</span></p>
+        </div>
+        <div>
+          <h3><span lang="en">Volunteering</span><span lang="fr">Bénévolat</span></h3>
+          <p><span lang="en">I volunteered in local associations on educational and solidarity activities. I learned collaboration, empathy and leadership.</span><span lang="fr">J’ai été bénévole dans des associations locales, pour des activités éducatives et solidaires. J’y ai appris la collaboration, l’empathie et le leadership.</span></p>
+        </div>
+        <div>
+          <h3><span lang="en">Cultural exchange</span><span lang="fr">Échange culturel</span></h3>
+          <p><span lang="en">With the Stevens Initiative Global Exchange, I presented the cities of Morocco to American students.</span><span lang="fr">Avec le Stevens Initiative Global Exchange, j’ai présenté les villes du Maroc à des étudiants américains.</span></p>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-
-    <!-- 💼 CAREER -->
-<!-- 💼 CAREER -->
-<section class="tab-content" id="content4">
-  <div class="career-section">
-    <h2>Career</h2>
-    <p>
-      This section presents my professional background, goals, and curriculum vitae.  
-      You can download or view my CV in both French and English below.
-    </p>
-
-    <div class="cv-buttons">
-      <a href="Fr.pdf" class="btn primary" target="_blank">📄 CV in French</a>
-      <a href="ang.pdf" class="btn secondary" target="_blank">📄 CV in English</a>
-    </div>
-
-    <div class="career-details">
-      <h3>Career Objectives</h3>
-      <p>
-        I aim to build a career in digital and electrical engineering, focusing on innovation,
-        electronics, and sustainable technologies.  
-        I’m motivated to gain international experience and collaborate in multidisciplinary projects.
-    </div>
-  </div>
-</section>
-
-
-    <!-- 🤝 CIVIC ENGAGEMENT -->
-<!-- 🤝 CIVIC ENGAGEMENT & LEADERSHIP -->
-<section class="tab-content" id="content5">
-  <div class="engagement-section">
-    <h2>Civic Engagement & Leadership</h2>
-    <p>
-      Beyond academics, I dedicate time to competitions and community service that develop teamwork, responsibility, and problem-solving skills.
-    </p>
-
-    <div class="engagement-cards">
-      <div class="eng-card">
-        <h3>🏆 Participation in Competitions</h3>
-        <p>
-          I took part in several scientific competitions such as the <strong>Olympiads of Mathematics and Physics</strong>,
-          as well as <strong>computer science contests</strong>.  
-          These experiences helped strengthen my analytical and creative thinking skills.
-        </p>
+    <!-- ===== SPORT ===== -->
+    <section class="sport" id="sport">
+      <h2><span lang="en">Sport and other activities</span><span lang="fr">Sport et autres activités</span></h2>
+      <div class="sports">
+        <div>
+          <img src="images/football.jpeg" width="225" height="225" loading="lazy" alt="Football">
+          <h3>Football</h3>
+          <p><span lang="en">For the strategy, the teamwork and the energy.</span><span lang="fr">Pour la stratégie, le jeu d’équipe et l’énergie.</span></p>
+        </div>
+        <div>
+          <img src="images/volleyball.jpeg" width="300" height="168" loading="lazy" alt="Volleyball">
+          <h3><span lang="en">Volleyball</span><span lang="fr">Volley-ball</span></h3>
+          <p><span lang="en">One of my favourite sports: fast and cooperative.</span><span lang="fr">Un de mes sports préférés : rapide et collectif.</span></p>
+        </div>
+        <div>
+          <img src="images/ping-pong.jpeg" width="275" height="183" loading="lazy" alt="Ping-pong">
+          <h3><span lang="en">Table tennis</span><span lang="fr">Ping-pong</span></h3>
+          <p><span lang="en">For precision, concentration and quick reflexes.</span><span lang="fr">Pour la précision, la concentration et les réflexes.</span></p>
+        </div>
       </div>
+    </section>
 
-      <div class="eng-card">
-        <h3>🤝 Community and Volunteering</h3>
-        <p>
-          I have been involved in <strong>local associations</strong> through volunteer work,
-          contributing to <strong>educational and solidarity-based activities</strong>.  
-          These experiences taught me collaboration, empathy, and leadership.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <!-- 🎨 OTHER ACTIVITIES -->
-    <section class="tab-content" id="content6">
-      <h2>Sport & other activities</h2>
-      <p>Personal interests, hobbies, and extracurricular achievements will be showcased here.</p>
-      <!-- ⚽️ SPORTS SECTION -->
-<div class="sports-section">
-  <h3>Sports I Enjoy</h3>
-  <p>I am passionate about several sports that help me stay active and develop teamwork, focus, and discipline.</p>
-
-  <div class="sports-grid">
-    <div class="sport-card">
-      <img src="foot.jpeg" alt="Football photo" class="sport-photo">
-      <h4>Football</h4>
-      <p>I love playing football for its strategy, teamwork, and competitive energy.</p>
-    </div>
-
-    <div class="sport-card">
-      <img src="vol.jpeg" alt="Volleyball photo" class="sport-photo">
-      <h4>Volleyball</h4>
-      <p>Volleyball is one of my favorite sports — fast-paced, cooperative, and full of energy.</p>
-    </div>
-
-    <div class="sport-card">
-      <img src="pgpog.jpeg" alt="Ping Pong photo" class="sport-photo">
-      <h4>Ping Pong</h4>
-      <p>I enjoy ping pong for its precision, concentration, and quick reflexes.</p>
-    </div>
-  </div>
-</div>
-
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <h2><span lang="en">Let’s talk</span><span lang="fr">Parlons-en</span></h2>
+      <a class="mail" href="mailto:ossamalkbab@gmail.com">ossamalkbab@gmail.com</a>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/oussama-el-qabbab-68a100439/">LinkedIn</a></li>
+        <li><a href="https://github.com/elqabbab-oussama">GitHub</a></li>
+        <li><a href="#work"><span lang="en">My CV</span><span lang="fr">Mon CV</span></a></li>
+      </ul>
     </section>
   </main>
+
+  <footer>Oussama EL QABBAB, Toulouse</footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
